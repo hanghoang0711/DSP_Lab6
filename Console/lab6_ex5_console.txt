@@ -1,0 +1,2 @@
+Bai 5 - 6 mau dau y[0..5] = [ 1.0000 1.5000 0.7500 0.3750 0.1875 0.0938 ]
+Đã lưu đồ thị Bài 5 tại: Images/lab6_ex5_spectra.png
